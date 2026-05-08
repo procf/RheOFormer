@@ -2,8 +2,8 @@
 # Usage: python train.py --config configs/channel.yaml
 
 # ── Data ──────────────────────────────────────────────────────────────────────
-train_data: /projects/props/Maedeh/NatComm Paper/Oldroyd/npzData   # directory containing training *.npz files
-test_data:  /projects/props/Maedeh/NatComm Paper/Oldroyd/npzData_test   # directory containing test *.npz files
+train_data: ./   # directory containing training *.npz files
+test_data:  ./   # directory containing test *.npz files
 interval: 2                      # temporal sub-sampling stride
 tw: 10                           # number of input (context) time steps
 
