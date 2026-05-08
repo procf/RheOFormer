@@ -1,6 +1,6 @@
 # RheOFormer
 
-Code accompanying the Nature Communications paper on **RheOFormer**, an OFormer-based neural operator for rheological and viscoelastic flow problems.
+Code accompanying the [arXive](https://arxiv.org/abs/2510.01365) paper on **RheOFormer**, an OFormer-based neural operator for rheological and viscoelastic flow problems.
 
 The repository covers two complementary sets of experiments. Both share the same OFormer backbone (`model.py`) but use different data pipelines, training scripts, and configs.
 
