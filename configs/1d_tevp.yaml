@@ -1,0 +1,54 @@
+# Configuration for TEVP rheometric flow training
+# RheOFormer: Rheological Operator Transformer
+
+# ── Output ───────────────────────────────────────────────────────────────────
+# Single root for this experiment's checkpoints, eval results and figures.
+# Use a unique log_dir per run to avoid mixing results.
+log_dir: ./TEVP_Results
+
+# ── Data ─────────────────────────────────────────────────────────────────────
+data:
+  n_train: 1000
+  n_test: 10
+  resolution: 500
+  tmax: 10.0
+  seed_train: 15
+  seed_test: 5
+
+# ── TEVP material parameters ────────────────────────────────────────────────
+material:
+  G: 40.0           # Elastic modulus [Pa]
+  sigma_y: 10.0     # Yield stress [Pa]
+  eta_s: 10.0       # Solvent viscosity [Pa·s]
+  eta_p: 5.0        # Plastic viscosity [Pa·s]
+  k_plus: 0.1       # Structure buildup rate [1/s]
+  k_minus: 0.3      # Structure breakdown rate [1/s]
+
+# ── GRF parameters ──────────────────────────────────────────────────────────
+grf:
+  length_scale: 0.2
+  output_scale: 1.0
+
+# ── Model architecture ──────────────────────────────────────────────────────
+model:
+  input_channels: 2       # γ̇(t) + t coordinate
+  out_channels: 2         # λ(t) and σ₁₂(t)
+  in_emb_dim: 50
+  out_seq_emb_dim: 50
+  encoder_depth: 4
+  decoder_depth: 3
+  decoder_scale: 2
+
+# ── Training ────────────────────────────────────────────────────────────────
+training:
+  batch_size: 16
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-4
+  max_iters: 10001
+  test_every: 1000
+  derivative_loss_weight: 1.0e-3    # λ for central-diff regularization
+  ckpt_every: 1000                  # Save checkpoint every N iterations
+  scheduler:
+    div_factor: 1.0e+4
+    pct_start: 0.2
+    final_div_factor: 1.0e+4
