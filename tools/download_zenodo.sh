@@ -3,7 +3,7 @@
 #
 #   bash tools/download_zenodo.sh <zenodo_record_id> [data|checkpoints|predictions ...]
 #
-# Without a part list all three archives are fetched: RheOFormer_data.zip (data/, ~3.4 GB),
+# Without a part list all three archives are fetched: RheOFormer_data.zip (data/, ~2.6 GB),
 # RheOFormer_checkpoints.zip (checkpoints/) and RheOFormer_predictions.zip (predictions/).
 set -euo pipefail
 cd "$(dirname "$0")/.."

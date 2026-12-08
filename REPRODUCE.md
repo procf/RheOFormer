@@ -99,4 +99,4 @@ Training times on one H200: rheometric models 1–5 min; 2D models 0.5–2 h.
   published ones qualitatively but not pixel for pixel.
 * **Giesekus contraction model**: the released checkpoint is iteration 22001 of a 40000-iteration OneCycle schedule
   (`training.schedule_iters` in its config), as published.
-* **Data**: see `data/README.md` (Zenodo) for the Wi conventions and the two wake parameter sweeps.
+* **Data**: see `data/README.md` (Zenodo) for the file format and the Wi conventions.
