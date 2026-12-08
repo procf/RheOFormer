@@ -1,0 +1,264 @@
+{
+ "text": {
+  "s_yy_nearzero_fraction": {
+   "reproduced": 0.898,
+   "published": "about 90%"
+  },
+  "s_yy_outside_ratio_pointwise_over_eq5": {
+   "reproduced": 102.1,
+   "published": "about 100"
+  },
+  "s_yy_inside_ratio_pointwise_over_eq5": {
+   "reproduced": 1.4,
+   "published": "comparable"
+  }
+ },
+ "all_entries_match_published": true,
+ "check": {
+  "pointwise_relative/u_x": {
+   "reproduced": [
+    0.000297,
+    0.000766
+   ],
+   "published": [
+    0.0003,
+    0.00077
+   ],
+   "match": true
+  },
+  "mse/u_x": {
+   "reproduced": [
+    8.47e-05,
+    0.000114
+   ],
+   "published": [
+    8.5e-05,
+    0.00011
+   ],
+   "match": true
+  },
+  "relative_l2/u_x": {
+   "reproduced": [
+    5.08e-05,
+    7.84e-05
+   ],
+   "published": [
+    5.1e-05,
+    7.8e-05
+   ],
+   "match": true
+  },
+  "joint_relative/u_x": {
+   "reproduced": [
+    5.44e-05,
+    9.37e-05
+   ],
+   "published": [
+    5.4e-05,
+    9.4e-05
+   ],
+   "match": true
+  },
+  "fraction/u_x": {
+   "reproduced": 0.1616,
+   "published": 0.16,
+   "match": true
+  },
+  "pointwise_relative/u_y": {
+   "reproduced": [
+    2.86e-05,
+    0.000753
+   ],
+   "published": [
+    2.9e-05,
+    0.00075
+   ],
+   "match": true
+  },
+  "mse/u_y": {
+   "reproduced": [
+    2.01e-05,
+    4.23e-05
+   ],
+   "published": [
+    2e-05,
+    4.2e-05
+   ],
+   "match": true
+  },
+  "relative_l2/u_y": {
+   "reproduced": [
+    1.29e-05,
+    3.55e-05
+   ],
+   "published": [
+    1.3e-05,
+    3.6e-05
+   ],
+   "match": true
+  },
+  "joint_relative/u_y": {
+   "reproduced": [
+    1.39e-05,
+    4.07e-05
+   ],
+   "published": [
+    1.4e-05,
+    4.1e-05
+   ],
+   "match": true
+  },
+  "fraction/u_y": {
+   "reproduced": 0.6628,
+   "published": 0.66,
+   "match": true
+  },
+  "pointwise_relative/s_xx": {
+   "reproduced": [
+    0.0012,
+    0.0276
+   ],
+   "published": [
+    0.0012,
+    0.028
+   ],
+   "match": true
+  },
+  "mse/s_xx": {
+   "reproduced": [
+    0.000767,
+    0.003
+   ],
+   "published": [
+    0.00077,
+    0.003
+   ],
+   "match": true
+  },
+  "relative_l2/s_xx": {
+   "reproduced": [
+    0.000477,
+    0.00268
+   ],
+   "published": [
+    0.00048,
+    0.0027
+   ],
+   "match": true
+  },
+  "joint_relative/s_xx": {
+   "reproduced": [
+    0.000546,
+    0.00293
+   ],
+   "published": [
+    0.00055,
+    0.0029
+   ],
+   "match": true
+  },
+  "fraction/s_xx": {
+   "reproduced": 0.6454,
+   "published": 0.65,
+   "match": true
+  },
+  "pointwise_relative/s_yy": {
+   "reproduced": [
+    0.000313,
+    0.151
+   ],
+   "published": [
+    0.00031,
+    0.15
+   ],
+   "match": true
+  },
+  "mse/s_yy": {
+   "reproduced": [
+    0.000391,
+    0.00176
+   ],
+   "published": [
+    0.00039,
+    0.0018
+   ],
+   "match": true
+  },
+  "relative_l2/s_yy": {
+   "reproduced": [
+    0.000224,
+    0.00148
+   ],
+   "published": [
+    0.00022,
+    0.0015
+   ],
+   "match": true
+  },
+  "joint_relative/s_yy": {
+   "reproduced": [
+    0.00028,
+    0.00171
+   ],
+   "published": [
+    0.00028,
+    0.0017
+   ],
+   "match": true
+  },
+  "fraction/s_yy": {
+   "reproduced": 0.8984,
+   "published": 0.9,
+   "match": true
+  },
+  "pointwise_relative/s_xy": {
+   "reproduced": [
+    0.000757,
+    0.00631
+   ],
+   "published": [
+    0.00076,
+    0.0063
+   ],
+   "match": true
+  },
+  "mse/s_xy": {
+   "reproduced": [
+    0.000281,
+    0.000584
+   ],
+   "published": [
+    0.00028,
+    0.00058
+   ],
+   "match": true
+  },
+  "relative_l2/s_xy": {
+   "reproduced": [
+    0.000197,
+    0.000479
+   ],
+   "published": [
+    0.0002,
+    0.00048
+   ],
+   "match": true
+  },
+  "joint_relative/s_xy": {
+   "reproduced": [
+    0.000189,
+    0.000492
+   ],
+   "published": [
+    0.00019,
+    0.00049
+   ],
+   "match": true
+  },
+  "fraction/s_xy": {
+   "reproduced": 0.3244,
+   "published": 0.32,
+   "match": true
+  }
+ }
+}

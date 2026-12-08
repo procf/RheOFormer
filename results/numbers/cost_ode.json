@@ -1,0 +1,22 @@
+{
+ "TEVP": {
+  "resolution": 500,
+  "tmax": 10.0,
+  "ms_mean": 2.1975139155983925,
+  "ms_std": 0.1988197442327037,
+  "n": 20
+ },
+ "Giesekus": {
+  "resolution": 100,
+  "tmax": 5.0,
+  "ms_mean": 1.4514501206576824,
+  "ms_std": 0.19738431439180706,
+  "n": 20
+ },
+ "meta": {
+  "cpu": "Intel(R) Xeon(R) Gold 6132 CPU @ 2.60GHz",
+  "cores": 4,
+  "jax": "0.4.23",
+  "slurm_job": "12479427"
+ }
+}

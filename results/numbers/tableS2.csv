@@ -1,0 +1,25 @@
+loss,channel,rel_l2_mean,rel_l2_std,rmse_mean
+Pointwise rel. (Eq. 7),u_x,0.0354545,0.00585751,0.000719212
+Pointwise rel. (Eq. 7),u_y,0.0889607,0.00947505,0.000436977
+Pointwise rel. (Eq. 7),s_xx,0.119555,0.0601404,0.0164304
+Pointwise rel. (Eq. 7),s_yy,0.422891,0.0393379,0.0342359
+Pointwise rel. (Eq. 7),s_xy,0.0865774,0.0253387,0.00522154
+Pointwise rel. (Eq. 7),mean,0.150688,,
+MSE,u_x,0.00822765,0.000968714,0.000110132
+MSE,u_y,0.0113195,0.00112066,2.96393e-05
+MSE,s_xx,0.0283549,0.003231,0.00194309
+MSE,s_yy,0.0279851,0.00344613,0.000595582
+MSE,s_xy,0.011697,0.001475,0.000512565
+MSE,mean,0.0175168,,
+"Global rel., per channel (Eq. 5)",u_x,0.00452183,0.000263591,7.46661e-05
+"Global rel., per channel (Eq. 5)",u_y,0.00646051,0.000430232,2.32423e-05
+"Global rel., per channel (Eq. 5)",s_xx,0.0122244,0.000550788,0.00166131
+"Global rel., per channel (Eq. 5)",s_yy,0.00832258,0.00060461,0.000408941
+"Global rel., per channel (Eq. 5)",s_xy,0.00693486,0.000268707,0.000413062
+"Global rel., per channel (Eq. 5)",mean,0.00769284,,
+"Global rel., joint",u_x,0.00469768,0.000618363,8.85368e-05
+"Global rel., joint",u_y,0.00723405,0.000648682,2.62024e-05
+"Global rel., joint",s_xx,0.0155776,0.000994234,0.00182511
+"Global rel., joint",s_yy,0.0136864,0.00080221,0.000492188
+"Global rel., joint",s_xy,0.00696109,0.000486549,0.000420932
+"Global rel., joint",mean,0.00963137,,

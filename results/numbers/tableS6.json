@@ -1,0 +1,79 @@
+{
+ "contraction_oldroydb": {
+  "C_sim_s": 28.0,
+  "C_sim_range_s": [
+   22.0,
+   38.0
+  ],
+  "input_frames": 10,
+  "predicted_frames": 16,
+  "input_sim_time_fraction": 0.36,
+  "f_in": 0.97,
+  "N_train": [
+   32,
+   64
+  ],
+  "data_generation_h": [
+   0.24888888888888888,
+   0.49777777777777776
+  ],
+  "iterations": 20000,
+  "C_train_h": 0.4259280555555555,
+  "C_inf_ms": [
+   11.14,
+   0.43
+  ],
+  "peak_memory_MiB": [
+   11793.29638671875,
+   276.5166015625
+  ],
+  "cost_reduction_per_query": 1.0305051609906688,
+  "N_star": [
+   2930.9424993364355,
+   4011.945322491129
+  ],
+  "upfront_cost_h": 0.6748169444444444
+ },
+ "wake_oldroydb": {
+  "C_sim_s": 54.0,
+  "C_sim_range_s": [
+   18.0,
+   203.0
+  ],
+  "input_frames": 5,
+  "predicted_frames": 46,
+  "input_sim_time_fraction": 0.08,
+  "f_in": 0.19,
+  "N_train": [
+   50,
+   200
+  ],
+  "data_generation_h": [
+   0.75,
+   3.0
+  ],
+  "iterations": 40000,
+  "C_train_h": 0.5112252777777778,
+  "C_inf_ms": [
+   15.49,
+   0.58
+  ],
+  "peak_memory_MiB": [
+   4100.40283203125,
+   119.1025390625
+  ],
+  "cost_reduction_per_query": 5.255223838473883,
+  "N_star": [
+   103.84132377927162,
+   289.0921133249978
+  ],
+  "upfront_cost_h": 1.2612252777777777
+ },
+ "rheometric": {
+  "ode_cpu_ms": {
+   "TEVP": 1.8693129532039165,
+   "Giesekus": 0.609010923653841
+  },
+  "rheoformer_tevp_gpu_ms": 2.5280749425292015
+ }
+}

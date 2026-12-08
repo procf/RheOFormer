@@ -1,0 +1,40 @@
+{
+ "training_loss_first_over_last_epoch": {
+  "pointwise_relative": {
+   "per_seed": [
+    2605.1,
+    2036.2,
+    1923.2
+   ],
+   "mean": 2188.1
+  },
+  "mse": {
+   "per_seed": [
+    7631.7,
+    12337.9,
+    11829.2
+   ],
+   "mean": 10599.6
+  },
+  "relative_l2": {
+   "per_seed": [
+    166.9,
+    163.5,
+    162.3
+   ],
+   "mean": 164.2
+  },
+  "joint_relative": {
+   "per_seed": [
+    154.1,
+    154.2,
+    158.1
+   ],
+   "mean": 155.5
+  },
+  "published": {
+   "pointwise_relative": "about 2000",
+   "relative_l2": "about 170"
+  }
+ }
+}

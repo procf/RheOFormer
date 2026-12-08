@@ -1,0 +1,289 @@
+{
+ "text_ratio_pointwise_over_eq5": {
+  "reproduced": 19.59,
+  "published": "about 20"
+ },
+ "all_entries_match_published": true,
+ "check": {
+  "pointwise_relative/u_x": {
+   "reproduced": [
+    0.035454,
+    0.005858,
+    0.000719
+   ],
+   "published": [
+    0.0355,
+    0.0059,
+    0.00072
+   ],
+   "match": true
+  },
+  "pointwise_relative/u_y": {
+   "reproduced": [
+    0.088961,
+    0.009475,
+    0.000437
+   ],
+   "published": [
+    0.089,
+    0.0095,
+    0.00044
+   ],
+   "match": true
+  },
+  "pointwise_relative/s_xx": {
+   "reproduced": [
+    0.119555,
+    0.06014,
+    0.01643
+   ],
+   "published": [
+    0.1196,
+    0.0601,
+    0.016
+   ],
+   "match": true
+  },
+  "pointwise_relative/s_yy": {
+   "reproduced": [
+    0.422891,
+    0.039338,
+    0.034236
+   ],
+   "published": [
+    0.4229,
+    0.0393,
+    0.034
+   ],
+   "match": true
+  },
+  "pointwise_relative/s_xy": {
+   "reproduced": [
+    0.086577,
+    0.025339,
+    0.005222
+   ],
+   "published": [
+    0.0866,
+    0.0253,
+    0.0052
+   ],
+   "match": true
+  },
+  "pointwise_relative/mean": {
+   "reproduced": 0.150688,
+   "published": 0.1507,
+   "match": true
+  },
+  "mse/u_x": {
+   "reproduced": [
+    0.008228,
+    0.000969,
+    0.00011
+   ],
+   "published": [
+    0.0082,
+    0.001,
+    0.00011
+   ],
+   "match": true
+  },
+  "mse/u_y": {
+   "reproduced": [
+    0.011319,
+    0.001121,
+    3e-05
+   ],
+   "published": [
+    0.0113,
+    0.0011,
+    3e-05
+   ],
+   "match": true
+  },
+  "mse/s_xx": {
+   "reproduced": [
+    0.028355,
+    0.003231,
+    0.001943
+   ],
+   "published": [
+    0.0284,
+    0.0032,
+    0.0019
+   ],
+   "match": true
+  },
+  "mse/s_yy": {
+   "reproduced": [
+    0.027985,
+    0.003446,
+    0.000596
+   ],
+   "published": [
+    0.028,
+    0.0034,
+    0.0006
+   ],
+   "match": true
+  },
+  "mse/s_xy": {
+   "reproduced": [
+    0.011697,
+    0.001475,
+    0.000513
+   ],
+   "published": [
+    0.0117,
+    0.0015,
+    0.00051
+   ],
+   "match": true
+  },
+  "mse/mean": {
+   "reproduced": 0.017517,
+   "published": 0.0175,
+   "match": true
+  },
+  "relative_l2/u_x": {
+   "reproduced": [
+    0.004522,
+    0.000264,
+    7.5e-05
+   ],
+   "published": [
+    0.0045,
+    0.0003,
+    7.5e-05
+   ],
+   "match": true
+  },
+  "relative_l2/u_y": {
+   "reproduced": [
+    0.006461,
+    0.00043,
+    2.3e-05
+   ],
+   "published": [
+    0.0065,
+    0.0004,
+    2.3e-05
+   ],
+   "match": true
+  },
+  "relative_l2/s_xx": {
+   "reproduced": [
+    0.012224,
+    0.000551,
+    0.001661
+   ],
+   "published": [
+    0.0122,
+    0.0006,
+    0.0017
+   ],
+   "match": true
+  },
+  "relative_l2/s_yy": {
+   "reproduced": [
+    0.008323,
+    0.000605,
+    0.000409
+   ],
+   "published": [
+    0.0083,
+    0.0006,
+    0.00041
+   ],
+   "match": true
+  },
+  "relative_l2/s_xy": {
+   "reproduced": [
+    0.006935,
+    0.000269,
+    0.000413
+   ],
+   "published": [
+    0.0069,
+    0.0003,
+    0.00041
+   ],
+   "match": true
+  },
+  "relative_l2/mean": {
+   "reproduced": 0.007693,
+   "published": 0.0077,
+   "match": true
+  },
+  "joint_relative/u_x": {
+   "reproduced": [
+    0.004698,
+    0.000618,
+    8.9e-05
+   ],
+   "published": [
+    0.0047,
+    0.0006,
+    8.9e-05
+   ],
+   "match": true
+  },
+  "joint_relative/u_y": {
+   "reproduced": [
+    0.007234,
+    0.000649,
+    2.6e-05
+   ],
+   "published": [
+    0.0072,
+    0.0006,
+    2.6e-05
+   ],
+   "match": true
+  },
+  "joint_relative/s_xx": {
+   "reproduced": [
+    0.015578,
+    0.000994,
+    0.001825
+   ],
+   "published": [
+    0.0156,
+    0.001,
+    0.0018
+   ],
+   "match": true
+  },
+  "joint_relative/s_yy": {
+   "reproduced": [
+    0.013686,
+    0.000802,
+    0.000492
+   ],
+   "published": [
+    0.0137,
+    0.0008,
+    0.00049
+   ],
+   "match": true
+  },
+  "joint_relative/s_xy": {
+   "reproduced": [
+    0.006961,
+    0.000487,
+    0.000421
+   ],
+   "published": [
+    0.007,
+    0.0005,
+    0.00042
+   ],
+   "match": true
+  },
+  "joint_relative/mean": {
+   "reproduced": 0.009631,
+   "published": 0.0096,
+   "match": true
+  }
+ }
+}

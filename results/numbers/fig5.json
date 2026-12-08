@@ -1,0 +1,13 @@
+{
+ "file": "ob_wake_Wi0.94059.npz",
+ "Wi": 0.94059,
+ "frame": "last predicted frame, t = 10 s",
+ "u_x_max_gt_cm_s": 2.8097180649638176,
+ "abs_error_max_cm_s": 0.20912960171699524,
+ "abs_error_max_over_u_x_max": 0.07443081365520861,
+ "abs_error_p99_cm_s": 0.15188498795032487,
+ "fraction_of_nodes_above_0.2_cm_s": 0.0012004801920768306,
+ "abs_error_max_refined_mesh_cm_s": 0.20912960171699524,
+ "colour_limit_panel_c_cm_s": 0.28097180649638176,
+ "n_nodes": 833
+}

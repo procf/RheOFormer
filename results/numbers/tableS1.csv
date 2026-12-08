@@ -1,0 +1,4 @@
+case,flux deviation (reference),divergence,wall slip
+Oldroyd-B contraction (Ntest = 16),0.18% (0.12%),0.025±0.007,0.0018±0.0005
+Giesekus contraction (Ntest = 4),0.89% (0.13%),0.023±0.005,0.0037±0.0009
+Triangular obstacle (Ntest = 24),-,0.100±0.033,0.0193±0.0060

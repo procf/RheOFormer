@@ -1,0 +1,40 @@
+model,alpha,regime,mean_error,std_error,n_samples
+giesekus_5levels,0.05,out of range,0.094798565,0.04971923,200
+giesekus_5levels,0.1,training,0.06014372,0.02092712,200
+giesekus_5levels,0.15,held-out,0.052112695,0.018686004,200
+giesekus_5levels,0.2,training,0.048695173,0.014810495,200
+giesekus_5levels,0.25,held-out,0.042883426,0.013193594,200
+giesekus_5levels,0.3,training,0.0418399,0.013239477,200
+giesekus_5levels,0.35,held-out,0.040644303,0.01123251,200
+giesekus_5levels,0.4,training,0.041193638,0.012002728,200
+giesekus_5levels,0.45,held-out,0.04163547,0.012523299,200
+giesekus_5levels,0.5,training,0.043600384,0.015054315,200
+giesekus_5levels,0.6,out of range,0.04834146,0.013584326,200
+giesekus_5levels,0.7,out of range,0.065913394,0.018647121,200
+giesekus_5levels,0.8,out of range,0.09562395,0.023060171,200
+giesekus_3levels,0.05,out of range,0.10631346,0.05854069,200
+giesekus_3levels,0.1,training,0.058291387,0.019566359,200
+giesekus_3levels,0.15,held-out,0.056922484,0.020752195,200
+giesekus_3levels,0.2,held-out,0.05270462,0.015627902,200
+giesekus_3levels,0.25,held-out,0.044841662,0.0134706395,200
+giesekus_3levels,0.3,training,0.042923804,0.012997584,200
+giesekus_3levels,0.35,held-out,0.04256315,0.011884561,200
+giesekus_3levels,0.4,held-out,0.042256948,0.011282418,200
+giesekus_3levels,0.45,held-out,0.04269339,0.012187237,200
+giesekus_3levels,0.5,training,0.04417105,0.014147699,200
+giesekus_3levels,0.6,out of range,0.050785694,0.013842408,200
+giesekus_3levels,0.7,out of range,0.06760094,0.016317874,200
+giesekus_3levels,0.8,out of range,0.092080005,0.021367798,200
+giesekus_noalpha,0.05,out of range,0.45088604,0.18640323,200
+giesekus_noalpha,0.1,training,0.34624714,0.13559103,200
+giesekus_noalpha,0.15,held-out,0.27951077,0.100638896,200
+giesekus_noalpha,0.2,training,0.18782212,0.070242874,200
+giesekus_noalpha,0.25,held-out,0.13293996,0.04596854,200
+giesekus_noalpha,0.3,training,0.088024504,0.026617108,200
+giesekus_noalpha,0.35,held-out,0.083128735,0.029350277,200
+giesekus_noalpha,0.4,training,0.122015126,0.046168994,200
+giesekus_noalpha,0.45,held-out,0.1738728,0.06283967,200
+giesekus_noalpha,0.5,training,0.22468108,0.07663715,200
+giesekus_noalpha,0.6,out of range,0.32834622,0.10182211,200
+giesekus_noalpha,0.7,out of range,0.42525932,0.13738751,200
+giesekus_noalpha,0.8,out of range,0.54595655,0.15114965,200

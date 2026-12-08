@@ -1,0 +1,66 @@
+{
+ "5levels_training_values": {
+  "mean": 0.04709456115961075,
+  "std": 0.017007002606987953,
+  "n_samples": 1000,
+  "published": 0.047,
+  "tolerance": 0.002,
+  "deviation": 9.456115961074818e-05,
+  "ok": true
+ },
+ "5levels_held_out_in_range": {
+  "mean": 0.044318970292806625,
+  "std": 0.014889799058437347,
+  "n_samples": 800,
+  "published": 0.044,
+  "tolerance": 0.002,
+  "deviation": 0.0003189702928066279,
+  "ok": true
+ },
+ "3levels_held_out_in_range": {
+  "mean": 0.04699704051017761,
+  "std": 0.015623949468135834,
+  "n_samples": 1200,
+  "published": 0.047,
+  "tolerance": 0.002,
+  "deviation": -2.9594898223878063e-06,
+  "ok": true
+ },
+ "5levels_alpha_0.05": {
+  "mean": 0.09479856491088867,
+  "std": 0.049719229340553284,
+  "n_samples": 200,
+  "published": 0.095,
+  "tolerance": 0.002,
+  "deviation": -0.00020143508911132924,
+  "ok": true
+ },
+ "5levels_alpha_0.8": {
+  "mean": 0.09562394767999649,
+  "std": 0.02306017093360424,
+  "n_samples": 200,
+  "published": 0.095,
+  "tolerance": 0.002,
+  "deviation": 0.0006239476799964894,
+  "ok": true
+ },
+ "noalpha_in_range": {
+  "mean": 0.1820269078016281,
+  "std": 0.11151466518640518,
+  "n_samples": 1800,
+  "published": 0.18,
+  "tolerance": 0.005,
+  "deviation": 0.0020269078016281195,
+  "ok": true
+ },
+ "N1_underprediction_t5_Wi0.9": {
+  "by_alpha": {
+   "0.1": 0.16632099449634552,
+   "0.25": 0.09143000096082687,
+   "0.45": 0.05604400113224983,
+   "0.7": 0.10409499704837799
+  },
+  "published": "6 to 17 %",
+  "ok": true
+ }
+}

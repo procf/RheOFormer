@@ -1,0 +1,6 @@
+channel,nearzero_fraction,Pointwise rel. inside,Pointwise rel. outside,MSE inside,MSE outside,"Global rel., per channel inside","Global rel., per channel outside","Global rel., joint inside","Global rel., joint outside"
+u_x,0.1616,0.0002972,0.0007661,8.466e-05,0.0001144,5.084e-05,7.839e-05,5.436e-05,9.365e-05
+u_y,0.6628,2.858e-05,0.0007525,2.011e-05,4.23e-05,1.293e-05,3.554e-05,1.391e-05,4.071e-05
+s_xx,0.6454,0.001203,0.02758,0.0007671,0.003001,0.0004768,0.002682,0.0005456,0.00293
+s_yy,0.8984,0.0003133,0.1515,0.0003909,0.001761,0.0002241,0.001483,0.0002805,0.001708
+s_xy,0.3244,0.000757,0.00631,0.0002815,0.0005837,0.0001969,0.0004793,0.000189,0.0004919

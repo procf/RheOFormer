@@ -1,0 +1,248 @@
+panel,model,N_train,S_or_Wi,metric,mean,std,n_samples
+a,TEVP,50,,channel_avg,0.2715348577156464,0.0897720164546602,20
+a,TEVP,100,,channel_avg,0.1171297122290718,0.08217300278401507,20
+a,TEVP,250,,channel_avg,0.040925762495697855,0.02874875111341106,20
+a,TEVP,500,,channel_avg,0.027254150481440965,0.021001922579161496,20
+a,TEVP,1000,,channel_avg,0.023325124614202785,0.01913181006632651,20
+a,TEVP,7000,,channel_avg,0.028617739947851356,0.023228768006210283,20
+a,Giesekus,100,,channel_avg,0.44852240268722776,0.18647815663235798,20
+a,Giesekus,250,,channel_avg,0.1548599022014568,0.07307242952113215,20
+a,Giesekus,500,,channel_avg,0.09062208968412902,0.03782532444961596,20
+a,Giesekus,1000,,channel_avg,0.05893475794019208,0.035855068012006996,20
+a,Giesekus,3000,,channel_avg,0.04358330030364849,0.021060334804331338,20
+a,Giesekus,7000,,channel_avg,0.039151267766043316,0.02201871308666378,20
+c,TEVP,1000,0.5,channel_avg,0.017206543650928923,0.005524787819574127,20
+c,TEVP,1000,0.75,channel_avg,0.014100813372073775,0.0036447821639250134,20
+c,TEVP,1000,1.0,channel_avg,0.0132077793182459,0.0029758547663170454,20
+c,TEVP,1000,1.25,channel_avg,0.013241327321977941,0.002722344786444266,20
+c,TEVP,1000,1.5,channel_avg,0.013779498580256514,0.002578908041919047,20
+c,TEVP,1000,2.0,channel_avg,0.016600017926706245,0.003995823841643214,20
+c,TEVP,1000,3.0,channel_avg,0.03226354366805023,0.015769032973896785,20
+c,TEVP,1000,4.0,channel_avg,0.06715646926047257,0.03744131579794425,20
+c,TEVP,1000,5.0,channel_avg,0.11929078691787205,0.06294405797901494,20
+c,TEVP,1000,6.0,channel_avg,0.18238169967103166,0.08778970872236466,20
+c,Giesekus,7000,0.5,channel_avg,0.023328654911115288,0.006953322501792573,20
+c,Giesekus,7000,0.75,channel_avg,0.0258695125789526,0.00940989455128927,20
+c,Giesekus,7000,1.0,channel_avg,0.0299947045683548,0.010895754692880923,20
+c,Giesekus,7000,1.25,channel_avg,0.035330604062741675,0.011394488191738796,20
+c,Giesekus,7000,1.5,channel_avg,0.04163127305273649,0.012434528200707206,20
+c,Giesekus,7000,2.0,channel_avg,0.055729189932146,0.016196483132903214,20
+c,Giesekus,7000,3.0,channel_avg,0.09193475902595269,0.030046824787933565,20
+c,Giesekus,7000,4.0,channel_avg,0.14248420018147112,0.049180875410365046,20
+c,Giesekus,7000,5.0,channel_avg,0.20792385740684236,0.07596632070004158,20
+c,Giesekus,7000,6.0,channel_avg,0.28144292502706925,0.1057200011176513,20
+b,Oldroyd-B contraction,8,,field0,0.058549554261427494,0.04638950201288038,16
+b,Oldroyd-B contraction,8,,field1,0.06394552560747963,0.0470821230609157,16
+b,Oldroyd-B contraction,8,,field2,0.13604461967334525,0.09592408226595496,16
+b,Oldroyd-B contraction,8,,field3,0.13514720354955326,0.10045777790865194,16
+b,Oldroyd-B contraction,8,,field4,0.07179757997356896,0.04769485410755296,16
+b,Oldroyd-B contraction,16,,field0,0.005596114965426151,0.0019924472414871303,16
+b,Oldroyd-B contraction,16,,field1,0.00812511032679936,0.0036143825095318787,16
+b,Oldroyd-B contraction,16,,field2,0.0176464521946851,0.011058982870760969,16
+b,Oldroyd-B contraction,16,,field3,0.014681267944338416,0.00878324591243569,16
+b,Oldroyd-B contraction,16,,field4,0.008668806793003053,0.005604386650526155,16
+b,Oldroyd-B contraction,32,,field0,0.00449745344431193,0.0011625455605683704,16
+b,Oldroyd-B contraction,32,,field1,0.006387502541158375,0.0015559396264775878,16
+b,Oldroyd-B contraction,32,,field2,0.011463023312875163,0.004753869081412531,16
+b,Oldroyd-B contraction,32,,field3,0.008107024841199129,0.0025540226290316596,16
+b,Oldroyd-B contraction,32,,field4,0.006638733871183024,0.0034079990305993274,16
+b,Oldroyd-B contraction,64,,field0,0.004457113765989179,0.0011944029643309489,16
+b,Oldroyd-B contraction,64,,field1,0.006227541465121379,0.001396691403092578,16
+b,Oldroyd-B contraction,64,,field2,0.011435568652233042,0.0048087530198618654,16
+b,Oldroyd-B contraction,64,,field3,0.007954539138714078,0.002185290127200579,16
+b,Oldroyd-B contraction,64,,field4,0.006674334182690813,0.0032380590295989858,16
+d,Oldroyd-B contraction,,0.25164,field0,0.002633781922530641,,1
+d,Oldroyd-B contraction,,0.25164,field1,0.004927521516806509,,1
+d,Oldroyd-B contraction,,0.25164,field2,0.006027802213471206,,1
+d,Oldroyd-B contraction,,0.25164,field3,0.005496501616982532,,1
+d,Oldroyd-B contraction,,0.25164,field4,0.0042747824900071715,,1
+d,Oldroyd-B contraction,,0.2946,field0,0.00328668084126033,,1
+d,Oldroyd-B contraction,,0.2946,field1,0.006005181117430124,,1
+d,Oldroyd-B contraction,,0.2946,field2,0.007008339969094505,,1
+d,Oldroyd-B contraction,,0.2946,field3,0.006156800535143293,,1
+d,Oldroyd-B contraction,,0.2946,field4,0.005197777136269935,,1
+d,Oldroyd-B contraction,,0.31987,field0,0.0035813150029185446,,1
+d,Oldroyd-B contraction,,0.31987,field1,0.0061660527158098975,,1
+d,Oldroyd-B contraction,,0.31987,field2,0.006989084614452167,,1
+d,Oldroyd-B contraction,,0.31987,field3,0.006203778676867017,,1
+d,Oldroyd-B contraction,,0.31987,field4,0.005677931973683056,,1
+d,Oldroyd-B contraction,,0.34514,field0,0.0034050887861806272,,1
+d,Oldroyd-B contraction,,0.34514,field1,0.006111174562691778,,1
+d,Oldroyd-B contraction,,0.34514,field2,0.006961115000122118,,1
+d,Oldroyd-B contraction,,0.34514,field3,0.006219483232828803,,1
+d,Oldroyd-B contraction,,0.34514,field4,0.0057189575129994825,,1
+d,Oldroyd-B contraction,,0.35082,field0,0.003436353605273392,,1
+d,Oldroyd-B contraction,,0.35082,field1,0.006174516530343933,,1
+d,Oldroyd-B contraction,,0.35082,field2,0.006889379179218957,,1
+d,Oldroyd-B contraction,,0.35082,field3,0.0062452062767204865,,1
+d,Oldroyd-B contraction,,0.35082,field4,0.005729220079212921,,1
+d,Oldroyd-B contraction,,0.37041,field0,0.003657620399447077,,1
+d,Oldroyd-B contraction,,0.37041,field1,0.006623201609598604,,1
+d,Oldroyd-B contraction,,0.37041,field2,0.007138564275001162,,1
+d,Oldroyd-B contraction,,0.37041,field3,0.006439473978331767,,1
+d,Oldroyd-B contraction,,0.37041,field4,0.005849037393415609,,1
+d,Oldroyd-B contraction,,0.38305,field0,0.0037059218318383036,,1
+d,Oldroyd-B contraction,,0.38305,field1,0.006809900818794218,,1
+d,Oldroyd-B contraction,,0.38305,field2,0.007515452911225874,,1
+d,Oldroyd-B contraction,,0.38305,field3,0.006867842621089477,,1
+d,Oldroyd-B contraction,,0.38305,field4,0.005976228406717663,,1
+d,Oldroyd-B contraction,,0.42096,field0,0.004308100032781303,,1
+d,Oldroyd-B contraction,,0.42096,field1,0.007823762940217001,,1
+d,Oldroyd-B contraction,,0.42096,field2,0.010049512062306466,,1
+d,Oldroyd-B contraction,,0.42096,field3,0.007416087764279398,,1
+d,Oldroyd-B contraction,,0.42096,field4,0.007676533525804267,,1
+d,Oldroyd-B contraction,,0.4336,field0,0.004655304585290147,,1
+d,Oldroyd-B contraction,,0.4336,field1,0.008272507584172632,,1
+d,Oldroyd-B contraction,,0.4336,field2,0.009985040050619278,,1
+d,Oldroyd-B contraction,,0.4336,field3,0.007793025521554771,,1
+d,Oldroyd-B contraction,,0.4336,field4,0.00797139205660421,,1
+d,Oldroyd-B contraction,,0.45884,field0,0.005149991390466071,,1
+d,Oldroyd-B contraction,,0.45884,field1,0.008451937143121051,,1
+d,Oldroyd-B contraction,,0.45884,field2,0.008749336980804481,,1
+d,Oldroyd-B contraction,,0.45884,field3,0.009815640755854576,,1
+d,Oldroyd-B contraction,,0.45884,field4,0.008379850379929369,,1
+d,Oldroyd-B contraction,,0.48412,field0,0.009830807535632107,,1
+d,Oldroyd-B contraction,,0.48412,field1,0.017424080025383808,,1
+d,Oldroyd-B contraction,,0.48412,field2,0.02524982357485418,,1
+d,Oldroyd-B contraction,,0.48412,field3,0.03581260438616143,,1
+d,Oldroyd-B contraction,,0.48412,field4,0.0352365214782893,,1
+d,Oldroyd-B contraction,,0.5094,field0,0.019789343359547743,,1
+d,Oldroyd-B contraction,,0.5094,field1,0.019995055579954492,,1
+d,Oldroyd-B contraction,,0.5094,field2,0.03691231745273179,,1
+d,Oldroyd-B contraction,,0.5094,field3,0.042760937774176735,,1
+d,Oldroyd-B contraction,,0.5094,field4,0.025699771148019548,,1
+d,Oldroyd-B contraction,,0.52204,field0,0.04007193113310769,,1
+d,Oldroyd-B contraction,,0.52204,field1,0.042198311427638795,,1
+d,Oldroyd-B contraction,,0.52204,field2,0.07814207551316513,,1
+d,Oldroyd-B contraction,,0.52204,field3,0.08686644686383428,,1
+d,Oldroyd-B contraction,,0.52204,field4,0.05153289173600901,,1
+d,Oldroyd-B contraction,,0.53468,field0,0.06198393444576166,,1
+d,Oldroyd-B contraction,,0.53468,field1,0.06624472060971466,,1
+d,Oldroyd-B contraction,,0.53468,field2,0.11955484367414723,,1
+d,Oldroyd-B contraction,,0.53468,field3,0.13194622428793673,,1
+d,Oldroyd-B contraction,,0.53468,field4,0.07831979072977276,,1
+d,Oldroyd-B contraction,,0.54732,field0,0.08435477185219784,,1
+d,Oldroyd-B contraction,,0.54732,field1,0.09064435471367985,,1
+d,Oldroyd-B contraction,,0.54732,field2,0.1604494604291008,,1
+d,Oldroyd-B contraction,,0.54732,field3,0.17640106894788915,,1
+d,Oldroyd-B contraction,,0.54732,field4,0.10507603177893847,,1
+d,Oldroyd-B contraction,,0.55992,field0,0.10661385430993973,,1
+d,Oldroyd-B contraction,,0.55992,field1,0.11478163628960968,,1
+d,Oldroyd-B contraction,,0.55992,field2,0.20057517116354026,,1
+d,Oldroyd-B contraction,,0.55992,field3,0.2226912510790019,,1
+d,Oldroyd-B contraction,,0.55992,field4,0.13254797547994662,,1
+d,Oldroyd-B contraction,,0.57256,field0,0.1283885536616262,,1
+d,Oldroyd-B contraction,,0.57256,field1,0.13817430376749973,,1
+d,Oldroyd-B contraction,,0.57256,field2,0.23914061747948248,,1
+d,Oldroyd-B contraction,,0.57256,field3,0.27401248043469906,,1
+d,Oldroyd-B contraction,,0.57256,field4,0.1640228282314623,,1
+d,Oldroyd-B contraction,,0.5852,field0,0.14937012620696533,,1
+d,Oldroyd-B contraction,,0.5852,field1,0.16069998941952945,,1
+d,Oldroyd-B contraction,,0.5852,field2,0.27301914524457105,,1
+d,Oldroyd-B contraction,,0.5852,field3,0.3284670335980266,,1
+d,Oldroyd-B contraction,,0.5852,field4,0.19428034939182517,,1
+d,Oldroyd-B contraction,,0.59784,field0,0.16963554213451112,,1
+d,Oldroyd-B contraction,,0.59784,field1,0.18245141573176224,,1
+d,Oldroyd-B contraction,,0.59784,field2,0.3059215434403078,,1
+d,Oldroyd-B contraction,,0.59784,field3,0.3664642139799918,,1
+d,Oldroyd-B contraction,,0.59784,field4,0.21429953692755513,,1
+d,Oldroyd-B contraction,,0.61048,field0,0.18910600202858713,,1
+d,Oldroyd-B contraction,,0.61048,field1,0.2043481252518815,,1
+d,Oldroyd-B contraction,,0.61048,field2,0.3373729509752566,,1
+d,Oldroyd-B contraction,,0.61048,field3,0.4001860167960025,,1
+d,Oldroyd-B contraction,,0.61048,field4,0.23278526150524723,,1
+d,Oldroyd-B contraction,,0.62312,field0,0.20768998797290722,,1
+d,Oldroyd-B contraction,,0.62312,field1,0.22246668279918422,,1
+d,Oldroyd-B contraction,,0.62312,field2,0.36769240106075585,,1
+d,Oldroyd-B contraction,,0.62312,field3,0.42824655695006375,,1
+d,Oldroyd-B contraction,,0.62312,field4,0.2507302592439722,,1
+d,Oldroyd-B contraction,,0.63576,field0,0.22539137980529397,,1
+d,Oldroyd-B contraction,,0.63576,field1,0.24221262294566726,,1
+d,Oldroyd-B contraction,,0.63576,field2,0.39573224720757855,,1
+d,Oldroyd-B contraction,,0.63576,field3,0.45565019334380374,,1
+d,Oldroyd-B contraction,,0.63576,field4,0.2678010578672215,,1
+d,Oldroyd-B contraction,,0.6484,field0,0.24223079521619045,,1
+d,Oldroyd-B contraction,,0.6484,field1,0.25838079462266084,,1
+d,Oldroyd-B contraction,,0.6484,field2,0.4225925814871285,,1
+d,Oldroyd-B contraction,,0.6484,field3,0.47804273011122794,,1
+d,Oldroyd-B contraction,,0.6484,field4,0.2843773109843293,,1
+d,Oldroyd-B contraction,,0.661,field0,0.2582619536329768,,1
+d,Oldroyd-B contraction,,0.661,field1,0.2760654547706125,,1
+d,Oldroyd-B contraction,,0.661,field2,0.4472919423662606,,1
+d,Oldroyd-B contraction,,0.661,field3,0.5006840751350204,,1
+d,Oldroyd-B contraction,,0.661,field4,0.30017554354613174,,1
+d,Oldroyd-B contraction,,0.67364,field0,0.27353575850541423,,1
+d,Oldroyd-B contraction,,0.67364,field1,0.29154816655115073,,1
+d,Oldroyd-B contraction,,0.67364,field2,0.47078514347740263,,1
+d,Oldroyd-B contraction,,0.67364,field3,0.520208858576573,,1
+d,Oldroyd-B contraction,,0.67364,field4,0.3154635184275258,,1
+d,Oldroyd-B contraction,,0.67608,field0,0.27637781758146346,,1
+d,Oldroyd-B contraction,,0.67608,field1,0.2942925275989597,,1
+d,Oldroyd-B contraction,,0.67608,field2,0.4751356254392795,,1
+d,Oldroyd-B contraction,,0.67608,field3,0.5237047852878222,,1
+d,Oldroyd-B contraction,,0.67608,field4,0.3183343356097425,,1
+d,Oldroyd-B contraction,,0.68628,field0,0.2881202122890137,,1
+d,Oldroyd-B contraction,,0.68628,field1,0.30651733670533987,,1
+d,Oldroyd-B contraction,,0.68628,field2,0.4928785074298873,,1
+d,Oldroyd-B contraction,,0.68628,field3,0.5384082235873123,,1
+d,Oldroyd-B contraction,,0.68628,field4,0.330087680229889,,1
+d,Oldroyd-B contraction,,0.69892,field0,0.3020457138926981,,1
+d,Oldroyd-B contraction,,0.69892,field1,0.32038612226292945,,1
+d,Oldroyd-B contraction,,0.69892,field2,0.5137974728367016,,1
+d,Oldroyd-B contraction,,0.69892,field3,0.5550008063848315,,1
+d,Oldroyd-B contraction,,0.69892,field4,0.34424696311570024,,1
+d,Oldroyd-B contraction,,0.71156,field0,0.31537297572779716,,1
+d,Oldroyd-B contraction,,0.71156,field1,0.33391901606554514,,1
+d,Oldroyd-B contraction,,0.71156,field2,0.5334724872467923,,1
+d,Oldroyd-B contraction,,0.71156,field3,0.5707437940398712,,1
+d,Oldroyd-B contraction,,0.71156,field4,0.3578036568222578,,1
+d,Oldroyd-B contraction,,0.7242,field0,0.32814809232538616,,1
+d,Oldroyd-B contraction,,0.7242,field1,0.34648096458828265,,1
+d,Oldroyd-B contraction,,0.7242,field2,0.5522236000706134,,1
+d,Oldroyd-B contraction,,0.7242,field3,0.5851457719355426,,1
+d,Oldroyd-B contraction,,0.7242,field4,0.37096291873750437,,1
+d,Oldroyd-B contraction,,0.72428,field0,0.3282419273661412,,1
+d,Oldroyd-B contraction,,0.72428,field1,0.34657518149778344,,1
+d,Oldroyd-B contraction,,0.72428,field2,0.5523600837833017,,1
+d,Oldroyd-B contraction,,0.72428,field3,0.5852532407971405,,1
+d,Oldroyd-B contraction,,0.72428,field4,0.37105990796570115,,1
+d,Oldroyd-B contraction,,0.73684,field0,0.34040477313065837,,1
+d,Oldroyd-B contraction,,0.73684,field1,0.3586733490037594,,1
+d,Oldroyd-B contraction,,0.73684,field2,0.5699624129739547,,1
+d,Oldroyd-B contraction,,0.73684,field3,0.5989794667878671,,1
+d,Oldroyd-B contraction,,0.73684,field4,0.38372559174811305,,1
+d,Oldroyd-B contraction,,0.739,field0,0.3424749102511764,,1
+d,Oldroyd-B contraction,,0.739,field1,0.3607439929331447,,1
+d,Oldroyd-B contraction,,0.739,field2,0.5729435511018959,,1
+d,Oldroyd-B contraction,,0.739,field3,0.6013136211559084,,1
+d,Oldroyd-B contraction,,0.739,field4,0.3859081938899503,,1
+d,Oldroyd-B contraction,,0.74948,field0,0.3521829710358721,,1
+d,Oldroyd-B contraction,,0.74948,field1,0.37057608508352013,,1
+d,Oldroyd-B contraction,,0.74948,field2,0.5868271048052737,,1
+d,Oldroyd-B contraction,,0.74948,field3,0.6122672841267589,,1
+d,Oldroyd-B contraction,,0.74948,field4,0.39626840311297895,,1
+d,Oldroyd-B contraction,,0.76208,field0,0.3635156128515265,,1
+d,Oldroyd-B contraction,,0.76208,field1,0.3819197866817459,,1
+d,Oldroyd-B contraction,,0.76208,field2,0.6030981060605791,,1
+d,Oldroyd-B contraction,,0.76208,field3,0.6247617888722635,,1
+d,Oldroyd-B contraction,,0.76208,field4,0.40947106937313504,,1
+d,Oldroyd-B contraction,,0.77472,field0,0.3744267042313556,,1
+d,Oldroyd-B contraction,,0.77472,field1,0.3925799582134246,,1
+d,Oldroyd-B contraction,,0.77472,field2,0.6187920101261862,,1
+d,Oldroyd-B contraction,,0.77472,field3,0.6360213333447168,,1
+d,Oldroyd-B contraction,,0.77472,field4,0.42342847956267704,,1
+d,Oldroyd-B contraction,,0.78388,field0,0.3820352338434442,,1
+d,Oldroyd-B contraction,,0.78388,field1,0.40007814602499,,1
+d,Oldroyd-B contraction,,0.78388,field2,0.629734323272664,,1
+d,Oldroyd-B contraction,,0.78388,field3,0.64396905063997,,1
+d,Oldroyd-B contraction,,0.78388,field4,0.4327424992281788,,1
+d,Oldroyd-B contraction,,0.78736,field0,0.3852191684033874,,1
+d,Oldroyd-B contraction,,0.78736,field1,0.4034196221773706,,1
+d,Oldroyd-B contraction,,0.78736,field2,0.6341858109947472,,1
+d,Oldroyd-B contraction,,0.78736,field3,0.6473461195836352,,1
+d,Oldroyd-B contraction,,0.78736,field4,0.4373099170233584,,1
+d,Oldroyd-B contraction,,0.8,field0,0.39647373620354226,,1
+d,Oldroyd-B contraction,,0.8,field1,0.41470539219460567,,1
+d,Oldroyd-B contraction,,0.8,field2,0.6510192331035215,,1
+d,Oldroyd-B contraction,,0.8,field3,0.6587608618898015,,1
+d,Oldroyd-B contraction,,0.8,field4,0.4518769674707002,,1

@@ -1,0 +1,25 @@
+flow,quantity,value
+contraction_oldroydb,C_sim per simulation [s],28 (22-38)
+contraction_oldroydb,Input / predicted snapshots,10 / 16
+contraction_oldroydb,Simulated time covered by the input snapshots,36%
+contraction_oldroydb,f_in (wall-clock),0.97
+contraction_oldroydb,N_train,32 / 64
+contraction_oldroydb,"Data generation, N_train C_sim [h]",0.25 / 0.50
+contraction_oldroydb,Training iterations (batch size 4),"20,000"
+contraction_oldroydb,C_train [h],0.43
+contraction_oldroydb,C_inf per query [ms],11.1 +- 0.4
+contraction_oldroydb,"Peak GPU memory, training / inference [GB]",11.8 / 0.28
+contraction_oldroydb,Cost reduction per query,1.03
+contraction_oldroydb,N*,2900 / 4000
+wake_oldroydb,C_sim per simulation [s],54 (18-203)
+wake_oldroydb,Input / predicted snapshots,5 / 46
+wake_oldroydb,Simulated time covered by the input snapshots,8%
+wake_oldroydb,f_in (wall-clock),0.19
+wake_oldroydb,N_train,50 / 200
+wake_oldroydb,"Data generation, N_train C_sim [h]",0.75 / 3.0
+wake_oldroydb,Training iterations (batch size 4),"40,000"
+wake_oldroydb,C_train [h],0.51
+wake_oldroydb,C_inf per query [ms],15.5 +- 0.6
+wake_oldroydb,"Peak GPU memory, training / inference [GB]",4.1 / 0.12
+wake_oldroydb,Cost reduction per query,5.3
+wake_oldroydb,N*,100 / 290
