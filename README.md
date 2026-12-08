@@ -96,4 +96,4 @@ physical units.
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be added on publication).
+If you use this code, please cite the paper (https://arxiv.org/abs/2510.01365).
