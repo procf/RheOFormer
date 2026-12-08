@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded from Zenodo (tools/download_zenodo.sh): simulations, trained models, model predictions
+/data/contraction_oldroydb
+/data/contraction_giesekus
+/data/wake_oldroydb
+/checkpoints
+/predictions
+
+# Outputs of training runs and rendered SI movies
+/runs
+/results/movies
