@@ -61,7 +61,7 @@ predictions used by the figure scripts are archived on Zenodo: **DOI: to be adde
 repository root with
 
 ```bash
-bash tools/download_zenodo.sh <zenodo_record_id>      # data/, checkpoints/, predictions/ (~6 GB); verifies checksums
+bash tools/download_zenodo.sh <zenodo_record_id>      # data/, checkpoints/, predictions/ (~5.4 GB); verifies checksums
 ```
 
 [`data/README.md`](data/README.md) describes the simulation files, the Weissenberg-number conventions and the
@@ -93,6 +93,11 @@ python scripts/predict_flow2d.py --checkpoint runs/contraction_oldroydb_N64/mode
 
 All fields are standardized channel-wise with the training-set mean and standard deviation; reported errors are in
 physical units.
+
+## License
+
+Code: MIT License ([`LICENSE`](LICENSE)); the model code is adapted from OFormer (MIT). Data and trained models on
+Zenodo: CC BY 4.0.
 
 ## Citation
 
