@@ -57,11 +57,11 @@ JAX is only used to generate the rheometric data; the CPU build is sufficient. T
 ## Data and trained models
 
 The simulation data (COMSOL Multiphysics), all trained models in this repository's checkpoint format, and the model
-predictions used by the figure scripts are archived on Zenodo: **DOI: to be added**. Download and unpack them into the
+predictions used by the figure scripts are archived on Zenodo: **DOI: [10.5281/zenodo.24961262](https://doi.org/10.5281/zenodo.24961262)**. Download and unpack them into the
 repository root with
 
 ```bash
-bash tools/download_zenodo.sh <zenodo_record_id>      # data/, checkpoints/, predictions/ (~5.4 GB); verifies checksums
+bash tools/download_zenodo.sh                         # data/, checkpoints/, predictions/ (~5.4 GB); verifies checksums
 ```
 
 [`data/README.md`](data/README.md) describes the simulation files, the Weissenberg-number conventions and the
