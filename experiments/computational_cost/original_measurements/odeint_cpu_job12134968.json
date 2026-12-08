@@ -1,0 +1,83 @@
+{
+ "TEVP": {
+  "res": 500,
+  "tmax": 10.0,
+  "material": {
+   "G": 40.0,
+   "sigma_y": 10.0,
+   "eta_s": 10.0,
+   "eta_p": 5.0,
+   "k_plus": 0.1,
+   "k_minus": 0.3
+  },
+  "grf": {
+   "length_scale": 0.2,
+   "output_scale": 1.0
+  },
+  "A_odeint_only": {
+   "mean_s": 0.0018693129532039165,
+   "std_s": 0.00017257642602287168,
+   "n": 20
+  },
+  "B_grf_plus_odeint": {
+   "mean_s": 0.14875269094482063,
+   "std_s": 0.01052002034700789,
+   "n": 20
+  },
+  "C_vmap20_per_sample": {
+   "mean_s": 0.016450039188688002,
+   "std_s": 0.002004021591010003,
+   "n_repeats": 3
+  },
+  "compile_s": {
+   "odeint": 1.4453331213444471,
+   "gen_one": 2.199860092252493,
+   "gen_vmap20_incl_first_run": 3.057375816628337
+  }
+ },
+ "Giesekus": {
+  "res": 100,
+  "tmax": 5.0,
+  "material": {
+   "eta_0": 1.0,
+   "tau": 1.0,
+   "alpha": 0.8
+  },
+  "grf": {
+   "length_scale": 0.2,
+   "output_scale": 1.0
+  },
+  "A_odeint_only": {
+   "mean_s": 0.000609010923653841,
+   "std_s": 0.0001039097569826463,
+   "n": 20
+  },
+  "B_grf_plus_odeint": {
+   "mean_s": 0.14745189123786986,
+   "std_s": 0.0120461305512094,
+   "n": 20
+  },
+  "C_vmap20_per_sample": {
+   "mean_s": 0.010641743429005146,
+   "std_s": 0.0014267529054751659,
+   "n_repeats": 3
+  },
+  "compile_s": {
+   "odeint": 2.769221469759941,
+   "gen_one": 4.883268429897726,
+   "gen_vmap20_incl_first_run": 6.116994584910572
+  }
+ },
+ "meta": {
+  "cpu": "Intel(R) Xeon(R) Platinum 8276 CPU @ 2.20GHz",
+  "host": "d0035",
+  "slurm_cpus": "4",
+  "jax": "0.3.25",
+  "devices": "[CpuDevice(id=0)]",
+  "python": "3.8.18",
+  "slurm_job": "12134968",
+  "odeint_tolerances": "jax default rtol=atol=1.4e-8, mxstep=inf",
+  "nproc_visible": 112,
+  "sched_affinity": 4
+ }
+}

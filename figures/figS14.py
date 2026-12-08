@@ -2,7 +2,7 @@
 
 (a) per-frame relative L2 error (norm over the nodes of each frame) vs time, mean over the 24 held-out cases
 (b) u_y fluctuation amplitude (std over t = 1-10 s) along y = 0.15 cm at the held-out Wi = 0.94
-(c-f) u_x and u_y at t = 10 s at probes A and B vs Wi; grey line: the 200 simulations of the pool (sweepA);
+(c-f) u_x and u_y at t = 10 s at probes A and B vs Wi; grey line: all 200 training-grid simulations;
       the inset of (c) is u_x at Wi = 0.94, t = 10 s with both probes marked.
 
 Inputs   results/numbers/interp_wake_N25_{error_vs_time,amplitude,probes}.csv
