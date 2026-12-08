@@ -1,0 +1,9 @@
+# Versions used to produce the released results (Python 3.11).
+torch==2.5.1
+jax==0.4.23          # CPU jaxlib is sufficient (data generation for the rheometric flows)
+jaxlib==0.4.23
+numpy==1.26.3
+scipy==1.11.4
+matplotlib==3.8.0
+einops==0.7.0
+pyyaml==6.0.1
