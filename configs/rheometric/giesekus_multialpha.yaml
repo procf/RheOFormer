@@ -1,0 +1,45 @@
+# One Giesekus rheometric model across the mobility parameter alpha (SI Section F, Fig. S17).
+# Data: experiments/multialpha/generate_data.py; training: experiments/multialpha/train.py.
+# The released checkpoints (checkpoints/multialpha/) were trained with the original code, whose loss also had a
+# derivative-matching term (weight 1e-3); the release training uses the relative L2 loss of Eq. (5) only.
+model_type: giesekus
+seed: 0                      # PyTorch seed (weights init, batch order) and seed of the validation split
+
+data:
+  alpha_levels: [0.1, 0.2, 0.3, 0.4, 0.5]
+  n_per_alpha: 1400          # 7000 samples in total
+  seed_train: 10000000       # training sample k (levels in order) uses jax.random.PRNGKey(seed_train + k)
+  train_file: multialpha/train_5levels.npz     # under data/
+  val_fraction: 0.05         # held out per alpha level, used only to log the validation loss
+  alpha_input: true          # alpha appended to the inputs as a constant channel
+  alpha_map: [0.3, 0.2]      # channel value (alpha - 0.3) / 0.2: the training range [0.1, 0.5] maps to [-1, 1]
+  resolution: 100            # time points on t in [0, tmax]
+  tmax: 5.0                  # s
+
+material:                    # Appendix, Giesekus model with tau_2 = 0; alpha is set per sample
+  eta_0: 1.0                 # Pa s (G_0 = eta_0 / tau = 1 Pa)
+  tau: 1.0                   # relaxation time tau_1 [s]
+
+grf:                         # as in the main text: kernel S exp(-(t - t')^2 / (2 l^2)), four independent components
+  length_scale: 0.2
+  output_scale: 1.0
+
+model:
+  input_channels: 6          # du12, du21, du11, du22 + alpha + time coordinate
+  out_channels: 3            # sigma_11, sigma_22, sigma_12
+  in_emb_dim: 80
+  out_seq_emb_dim: 80
+  encoder_depth: 4
+  decoder_depth: 4
+  decoder_scale: 2
+
+training:
+  batch_size: 16
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-4
+  iters: 10001
+  log_every: 1000
+  scheduler:
+    div_factor: 1.0e+4
+    pct_start: 0.2
+    final_div_factor: 1.0e+4

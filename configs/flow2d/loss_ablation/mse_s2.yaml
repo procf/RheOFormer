@@ -1,0 +1,33 @@
+# Loss ablation (SI Section B, Fig. S13, Tables S2-S3): L2, mean squared error on the standardized fields (original run id L2), seed 2.
+# Identical to contraction_oldroydb_N64.yaml except name, training.seed, training.loss and training.eval_every.
+name: loss_ablation_mse_s2
+
+data:
+  split: splits/contraction_oldroydb_N64.json   # relative to the data root; lists the train/test simulations
+  interval: 2              # every second stored snapshot is used
+  tw: 10                    # input snapshots; the remaining snapshots are predicted
+
+model:
+  input_channels: 7        # u_x, u_y, s_xx, s_yy, s_xy, x, y
+  out_channels: 5          # u_x, u_y, s_xx, s_yy, s_xy
+  emb_dim: 256
+  heads: 1
+  depth: 8                 # Galerkin attention layers in the encoder
+  res: 200                 # rotary embedding frequency scale (min_freq = 1 / res)
+  emb_dropout: 0.0
+  dropout: 0.2             # dropout on the latent field entering the decoder
+  fourier_scale: 2         # std of the random Fourier projection of node coordinates
+
+training:
+  seed: 2
+  batch_size: 4
+  iters: 20000
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 20.0          # max gradient norm of the encoder parameters
+  curriculum_ratio: 0.2    # first 20 % of the schedule: shortened output window ...
+  curriculum_init: 4       # ... starting at 4 frames
+  loss: mse
+  eval_every: 160          # test error every 10 epochs of 16 iterations (Fig. S13b)
+  num_workers: 10
+  tf32: false
