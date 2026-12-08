@@ -1,0 +1,35 @@
+{
+ "train": [
+  "contraction_giesekus/giesekus_contraction_Wi0.10000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi0.20000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi0.40000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi0.60000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi0.80000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.00000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.20000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.40000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.54000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.60000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.80000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi2.00000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi2.40000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi2.60000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi2.80000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.00000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.20000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.38000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.40000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.60000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.80000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi4.00000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi4.10000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi4.20000.npz"
+ ],
+ "test": [
+  "contraction_giesekus/giesekus_contraction_Wi1.30000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi1.70000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.10000.npz",
+  "contraction_giesekus/giesekus_contraction_Wi3.90000.npz"
+ ],
+ "notes": "Giesekus 4:1 contraction, 24 training simulations (Fig. 4b, Fig. S18, Tables S1, S5, Movie S1)."
+}

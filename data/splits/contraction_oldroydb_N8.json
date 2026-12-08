@@ -1,0 +1,31 @@
+{
+ "train": [
+  "contraction_oldroydb/ob_contraction_Wi0.00400.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.11772.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.23143.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.34514.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.45884.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.57256.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.68628.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.80000.npz"
+ ],
+ "test": [
+  "contraction_oldroydb/ob_contraction_Wi0.13988.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.15111.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.15903.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.16936.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.18383.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.18522.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.18747.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.24379.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.25164.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.34644.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.35082.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.37886.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.67608.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.72428.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.73900.npz",
+  "contraction_oldroydb/ob_contraction_Wi0.78388.npz"
+ ],
+ "notes": "Oldroyd-B 4:1 contraction, 8 training simulations (Fig. 6b, Table S5)."
+}
