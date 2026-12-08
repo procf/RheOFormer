@@ -1,7 +1,7 @@
 # 2D simulation data
 
 The canonical-flow simulations used to train and test every 2D model of the paper (COMSOL Multiphysics 6.1; setups in
-SI Section A). The simulation files are distributed on Zenodo (DOI: to be added); `splits/` and `MANIFEST.csv`
+SI Section A). The simulation files are distributed on Zenodo (DOI: [10.5281/zenodo.24961262](https://doi.org/10.5281/zenodo.24961262)); `splits/` and `MANIFEST.csv`
 are in this repository.
 
 ```
